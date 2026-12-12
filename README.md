@@ -11,15 +11,11 @@
   </a>
 </p>
 
----
-
 ## 💫 About Me
 
 - 🎓 Studying **Data Science at the University of British Columbia**
 - 🦌 Worked as a **Wildlife Coexistence Research Assistant** at UBC, processing and tagging **70,000+ camera-trap images**
 - 📈 Evaluated **SpeciesNet** against human annotations in R and built **Shiny dashboards** for graduate researchers
-
----
 
 ## 💻 Tech Stack
 
@@ -55,8 +51,6 @@
 
 - **Data science** · Data wrangling, missing-data diagnostics and imputation
 - **Statistics** · Study design, hypothesis testing, generalized linear models, bootstrapping, model evaluation
-
----
 
 ## 📊 Selected Projects
 
